@@ -9,7 +9,7 @@ denethor-ah-backend
 │   │───models
 │   │───migrations
 |   │───seeders
-│   └───v1
+│   └───api
 │   │   │───routes
 │   │   │───controllers
 │   │   │───middleware
