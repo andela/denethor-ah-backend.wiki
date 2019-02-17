@@ -4,12 +4,12 @@ denethor-ah-backend
 │
 │    
 │
-└───server
+└───server/
 │   │───config
 │   │───models
 │   │───migrations
 |   │───seeders
-│   └───api
+│   └───api/
 │   │   │───routes
 │   │   │───controllers
 │   │   │───middleware
